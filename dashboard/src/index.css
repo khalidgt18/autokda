@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  /* AutoKDA Dark Mode Palette */
+  --color-bg-primary: #030712;
+  --color-bg-secondary: #111827;
+  --color-bg-card: #1f2937;
+  --color-border: #374151;
+  --color-text-primary: #f3f4f6;
+  --color-text-secondary: #9ca3af;
+  --color-text-muted: #6b7280;
+
+  /* Agent Colors */
+  --color-agent-sot: #a78bfa;
+  --color-agent-master: #60a5fa;
+  --color-agent-guardian: #34d399;
+  --color-agent-dev: #f97316;
+  --color-agent-qa: #f472b6;
+
+  /* Status Colors */
+  --color-status-idle: #6b7280;
+  --color-status-thinking: #facc15;
+  --color-status-executing: #60a5fa;
+  --color-status-verifying: #a78bfa;
+  --color-status-blocked: #ef4444;
+
+  /* Confidence Colors */
+  --color-confidence-high: #22c55e;
+  --color-confidence-medium: #eab308;
+  --color-confidence-low: #ef4444;
+  --color-confidence-untested: #6b7280;
+
+  /* Concern Lifecycle */
+  --color-concern-open: #eab308;
+  --color-concern-investigating: #3b82f6;
+  --color-concern-consensus: #22c55e;
+  --color-concern-deadlock: #ef4444;
+  --color-concern-resolved: #6b7280;
+
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "autokda",
+  "version": "1.0.0",
+  "description": "Autonomous spec-driven software development system — BMAD Method + OpenClaw",
+  "type": "module",
+  "main": "src/init.js",
+  "scripts": {
+    "start": "node src/init.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "bmad",
+    "openclaw",
+    "autonomous",
+    "software-factory"
+  ],
+  "author": "Khalid",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}

@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  gateway:
+    image: adala-clawdbot:latest
+    container_name: autokda-gateway
+    ports:
+      - "18789:18789"
+    environment:
+      - CLAWDBOT_GATEWAY_TOKEN=${CLAWDBOT_GATEWAY_TOKEN:-autokda-dev-token}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - .:/home/clawdbot/workspace
+    restart: unless-stopped
+
+  dashboard:
+    build: ./dashboard
+    container_name: autokda-dashboard
+    ports:
+      - "3000:3000"
+    depends_on:
+      - gateway
+    restart: unless-stopped

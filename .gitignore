@@ -1,0 +1,7 @@
+.system/
+node_modules/
+.env
+dist/
+dashboard/dist/
+dashboard/node_modules/
+*.tmp
